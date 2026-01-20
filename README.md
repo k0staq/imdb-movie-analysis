@@ -3,8 +3,15 @@
 📄 **Visual report:**  
 [Movie Analysis Report](report/movie_analysis_report.md)
 
-End-to-end PostgreSQL + Python analysis of movie quality, popularity, and cultural impact using real IMDb data.  
-The focus is on analytical reasoning and storytelling, not just querying.
+🔹 Quick Overview
+
+This project analyzes IMDb movie ratings using SQL and Python, with a focus on how
+simple averages can be misleading without proper segmentation.
+
+The goal was to practice real-world analytical thinking:
+- identifying data bias and limitations
+- using thresholds and percentiles instead of naive aggregates
+- clearly communicating insights through visualizations
 
 ---
 
